@@ -1,0 +1,2 @@
+<!--/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Regulation of all Class A &amp; B Medical Devices under Licensing regime, w.e.f 01.10.2022, as per G.S.R. 102(E) dt 11.02.2020.pdf --> 
+          <iframe src='/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Regulation of all Class A & B Medical Devices under Licensing regime, w.e.f 01.10.2022, as per G.S.R. 102(E) dt 11.02.2020.pdf' width='100%' height='100%' target='_blank'>

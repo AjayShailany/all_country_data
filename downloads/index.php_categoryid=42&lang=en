@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+
+<html  dir="ltr" lang="en" xml:lang="en">
+<head>
+    <title>All courses | PHAC Training Portal</title>
+    <link rel="shortcut icon" href="https://training-formation.phac-aspc.gc.ca/pluginfile.php/1/core_admin/favicon/64x64/1757588480/favicon-phac%20%281%29.png" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="moodle, All courses | PHAC Training Portal" />
+<link rel="stylesheet" type="text/css" href="https://training-formation.phac-aspc.gc.ca/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.css" /><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://training-formation.phac-aspc.gc.ca/theme/styles.php/adaptable/1757588480_1/all" />
+<script>
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/training-formation.phac-aspc.gc.ca","homeurl":{},"sesskey":"ONNduTUiFx","sessiontimeout":"7200","sessiontimeoutwarning":"1200","themerev":"1757588480","slasharguments":1,"theme":"adaptable","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1757588480","admin":"admin","svgicons":true,"usertimezone":"America\/New_York","language":"en","courseId":1,"courseContextId":2,"contextid":39220,"contextInstanceId":42,"langrev":1758876604,"templaterev":"1757588480"};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/training-formation.phac-aspc.gc.ca\/lib\/yuilib\/3.17.2\/","comboBase":"https:\/\/training-formation.phac-aspc.gc.ca\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/training-formation.phac-aspc.gc.ca\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/training-formation.phac-aspc.gc.ca\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/training-formation.phac-aspc.gc.ca\/theme\/yui_combo.php?m\/1757588480\/","combine":true,"comboBase":"https:\/\/training-formation.phac-aspc.gc.ca\/theme\/yui_combo.php?","ext":false,"root":"m\/1757588480\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-languninstallconfirm":{"requires":["base","node","moodle-core-notification-confirm","moodle-core-notification-alert"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-tooltip":{"requires":["base","node","io-base","moodle-core-notification-dialogue","json-parse","widget-position","widget-position-align","event-outside","cache-base"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-popuphelp":{"requires":["moodle-core-tooltip"]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-formchangechecker":{"requires":["base","event-focus","moodle-core-event"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-backup-backupselectall":{"requires":["node","event","node-event-simulate","anim"]},"moodle-backup-confirmcancel":{"requires":["node","node-event-simulate","moodle-core-notification-confirm"]},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-form-passwordunmask":{"requires":[]},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-question-preview":{"requires":["base","dom","event-delegate","event-key","core_question_engine"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_coursecompleted-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_language-form":{"requires":["base","node","event","node-event-simulate","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_attendance-groupfilter":{"requires":["base","node"]},"moodle-mod_customcert-rearrange":{"requires":["dd-delegate","dd-drag"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form"]},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-filter_glossary-autolinker":{"requires":["base","node","io-base","json-parse","event-delegate","overlay","moodle-core-event","moodle-core-notification-alert","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-filter_mathjaxloader-loader":{"requires":["moodle-core-event"]},"moodle-editor_atto-editor":{"requires":["node","transition","io","overlay","escape","event","event-simulate","event-custom","node-event-html5","node-event-simulate","yui-throttle","moodle-core-notification-dialogue","moodle-core-notification-confirm","moodle-editor_atto-rangy","handlebars","timers","querystring-stringify"]},"moodle-editor_atto-plugin":{"requires":["node","base","escape","event","event-outside","handlebars","event-custom","timers","moodle-editor_atto-menu"]},"moodle-editor_atto-menu":{"requires":["moodle-core-notification-dialogue","node","event","event-custom"]},"moodle-editor_atto-rangy":{"requires":[]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-qbank_editquestion-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-tool_capability-search":{"requires":["base","node"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-tool_monitor-dropdown":{"requires":["base","event","node"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-warning","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-atto_accessibilitychecker-button":{"requires":["color-base","moodle-editor_atto-plugin"]},"moodle-atto_accessibilityhelper-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_align-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_bold-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_charmap-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_clear-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_collapse-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emojipicker-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emoticon-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_equation-button":{"requires":["moodle-editor_atto-plugin","moodle-core-event","io","event-valuechange","tabview","array-extras"]},"moodle-atto_h5p-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_html-button":{"requires":["promise","moodle-editor_atto-plugin","moodle-atto_html-beautify","moodle-atto_html-codemirror","event-valuechange"]},"moodle-atto_html-codemirror":{"requires":["moodle-atto_html-codemirror-skin"]},"moodle-atto_html-beautify":{},"moodle-atto_image-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_indent-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_italic-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_link-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-usedfiles":{"requires":["node","escape"]},"moodle-atto_media-button":{"requires":["moodle-editor_atto-plugin","moodle-form-shortforms"]},"moodle-atto_noautolink-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_orderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_recordrtc-recording":{"requires":["moodle-atto_recordrtc-button"]},"moodle-atto_recordrtc-button":{"requires":["moodle-editor_atto-plugin","moodle-atto_recordrtc-recording"]},"moodle-atto_rtl-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_strike-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_subscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_superscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_table-button":{"requires":["moodle-editor_atto-plugin","moodle-editor_atto-menu","event","event-valuechange"]},"moodle-atto_title-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_underline-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_undo-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_unorderedlist-button":{"requires":["moodle-editor_atto-plugin"]}}},"gallery":{"name":"gallery","base":"https:\/\/training-formation.phac-aspc.gc.ca\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/training-formation.phac-aspc.gc.ca\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1757588480\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/training-formation.phac-aspc.gc.ca\/lib\/javascript.php\/1757588480\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/training-formation.phac-aspc.gc.ca\/lib\/javascript.php\/1757588480\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]},"mathjax":{"name":"mathjax","fullpath":"https:\/\/cdn.jsdelivr.net\/npm\/mathjax@2.7.9\/MathJax.js?delayStartupUntil=configured"}}};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+
+<meta name="viewport" content="initial-scale=1.0, width=device-width" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P4XGVTV2RG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-P4XGVTV2RG');
+</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Twitter Card data -->
+    <meta name="twitter:card" value="summary">
+    <meta name="twitter:site" value="{mlang en}PHAC Training Portal{mlang}{mlang fr}Portail de formation de l&#039;ASPC{mlang}">
+    <meta name="twitter:title" value="All courses | PHAC Training Portal">
+
+    <!-- Open Graph data -->
+    <meta property="og:title" content="All courses | PHAC Training Portal">
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="">
+    <meta name="og:site_name" value="{mlang en}PHAC Training Portal{mlang}{mlang fr}Portail de formation de l&#039;ASPC{mlang}">
+
+    <!-- Chrome, Firefox OS and Opera on Android topbar color -->
+    <meta name="theme-color" content="#3A454b">
+
+    <!-- Windows Phone topbar color -->
+    <meta name="msapplication-navbutton-color" content="#3A454b">
+
+    <!-- iOS Safari topbar color -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="#3A454b">
+
+</head><body  id="page-course-index-category" class="format-site limitedwidth  path-course path-course-index dir-ltr lang-en yui-skin-sam yui3-skin-sam training-formation-phac-aspc-gc-ca pagelayout-coursecategory course-1 context-39220 category-42 category-144 notloggedin theme_adaptable two-column  fullin header-style1 showblockicons standard uses-drawers responsivesectionnav"><div>
+    <a class="sr-only sr-only-focusable" href="#maincontent">Skip to main content</a>
+</div><script src="https://training-formation.phac-aspc.gc.ca/lib/javascript.php/1757588480/lib/polyfills/polyfill.js"></script>
+<script src="https://training-formation.phac-aspc.gc.ca/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.js"></script><script src="https://training-formation.phac-aspc.gc.ca/lib/javascript.php/1757588480/lib/javascript-static.js"></script>
+<script>
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+<div id="page-wrapper"><div  class="drawer drawer-right d-none d-print-none not-initialized" data-region="fixed-drawer" id="theme_adaptable-drawers-sidepost" data-preference="drawer-open-block" data-state="show-drawer-right" data-forceopen="" data-close-on-resize="1">
+    <div class="drawerheader">
+        <button
+            class="btn drawertoggle icon-no-margin hidden"
+            data-toggler="drawers"
+            data-action="closedrawer"
+            data-target="theme_adaptable-drawers-sidepost"
+            data-toggle="tooltip"
+            data-placement="left"
+            title="Close block drawer"
+        >
+            <i class="icon fa fa-times fa-fw " aria-hidden="true"  ></i>
+        </button>
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                    <section class="d-print-none" aria-label="Blocks">
+                
+                <aside id="block-region-side-post" class="block-region" data-blockregion="side-post" data-droptarget="1"><h2 class="sr-only">Blocks</h2><a class="skip skip-block" id="fsb-1" href="#sb-1">Skip Upcoming events</a><section id="inst215508" class="block_calendar_upcoming block mb-3" role="complementary" data-block="calendar_upcoming" data-instanceid="215508" aria-labelledby="instance-215508-header"><div class="header"><div class="title"><div class="block_action"></div><h2 class="d-inline" id="instance-215508-header">Upcoming events</h2><div class="block-controls float-right"></div></div></div><div class="content"><div id="calendar-upcoming-block-68db9bb58bfc168db9bb584ce34" data-template="core_calendar/upcoming_mini">
+    <div class="card-text content calendarwrapper" id="month-upcoming-mini-68db9bb58bfc168db9bb584ce34" data-context-id="0" data-courseid="1" data-categoryid="42">
+        <span class="overlay-icon-container hidden" data-region="overlay-icon-container">
+            <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw "  title="Loading" aria-label="Loading"></i></span>
+        </span>
+            There are no upcoming events
+    </div>
+</div><div class="footer"><div class="gotocal"><a href="https://training-formation.phac-aspc.gc.ca/calendar/view.php?view=upcoming&amp;category=42">Go to calendar...</a></div></div></div></section><span class="skip-block-to" id="sb-1"></span><a class="skip skip-block" id="fsb-2" href="#sb-2">Skip Navigation</a><section id="inst4" class="block_navigation block mb-3" role="navigation" data-block="navigation" data-instanceid="4" aria-labelledby="instance-4-header"><div class="header"><div class="title"><div class="block_action"></div><h2 class="d-inline" id="instance-4-header">Navigation</h2><div class="block-controls float-right"></div></div></div><div class="content"><ul class="block_tree list" role="tree" data-ajax-loader="block_navigation/nav_loader"><li class="type_unknown depth_1 contains_branch" role="treeitem" aria-expanded="true" aria-owns="random68db9bb584ce36_group" data-collapsible="false" aria-labelledby="random68db9bb584ce35_label_1_1"><p class="tree_item branch navigation_node"><a tabindex="-1" id="random68db9bb584ce35_label_1_1" href="https://training-formation.phac-aspc.gc.ca/">Home</a></p><ul id="random68db9bb584ce36_group" role="group"><li class="type_custom depth_2 item_with_icon" role="treeitem" aria-labelledby="random68db9bb584ce37_label_2_3"><p class="tree_item hasicon"><a tabindex="-1" id="random68db9bb584ce37_label_2_3" href="https://training-formation.phac-aspc.gc.ca/my/courses.php"><i class="icon fa fa-compass fa-fw navicon" aria-hidden="true"  ></i><span class="item-content-wrap">My courses</span></a></p></li><li class="type_activity depth_2 item_with_icon" role="treeitem" aria-labelledby="random68db9bb584ce37_label_2_4"><p class="tree_item hasicon"><a tabindex="-1" id="random68db9bb584ce37_label_2_4" title="Forum" href="https://training-formation.phac-aspc.gc.ca/mod/forum/view.php?id=4"><img class="icon navicon" alt="Forum" title="Forum" src="https://training-formation.phac-aspc.gc.ca/theme/image.php/adaptable/forum/1757588480/monologo" /><span class="item-content-wrap">News</span></a></p></li><li class="type_container depth_2 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce310_group" aria-labelledby="random68db9bb584ce37_label_2_8"><p class="tree_item branch"><a tabindex="-1" id="random68db9bb584ce37_label_2_8" href="https://training-formation.phac-aspc.gc.ca/local/facilitator/">Manage Training</a></p><ul id="random68db9bb584ce310_group" role="group" aria-hidden="true"><li class="type_container depth_3 item_with_icon" role="treeitem" aria-labelledby="random68db9bb584ce311_label_3_9"><p class="tree_item hasicon"><a tabindex="-1" id="random68db9bb584ce311_label_3_9" href="https://training-formation.phac-aspc.gc.ca/local/facilitator/requestaccess.php"><i class="icon fa fa-compass fa-fw navicon" aria-hidden="true"  ></i><span class="item-content-wrap">Request Access to Training Records</span></a></p></li><li class="type_container depth_3 item_with_icon" role="treeitem" aria-labelledby="random68db9bb584ce311_label_3_10"><p class="tree_item hasicon"><a tabindex="-1" id="random68db9bb584ce311_label_3_10" href="https://training-formation.phac-aspc.gc.ca/local/facilitator/grantaccess.php"><i class="icon fa fa-compass fa-fw navicon" aria-hidden="true"  ></i><span class="item-content-wrap">Grant Facilitator Access</span></a></p></li></ul></li><li class="type_system depth_2 item_with_icon" role="treeitem" aria-labelledby="random68db9bb584ce37_label_2_11"><p class="tree_item hasicon"><a tabindex="-1" id="random68db9bb584ce37_label_2_11" href="https://training-formation.phac-aspc.gc.ca/my/courses.php"><i class="icon fa fa-graduation-cap fa-fw navicon" aria-hidden="true"  ></i><span class="item-content-wrap">My courses</span></a></p></li><li class="type_system depth_2 contains_branch" role="treeitem" aria-expanded="true" aria-owns="random68db9bb584ce315_group" aria-labelledby="random68db9bb584ce37_label_2_12"><p class="tree_item branch canexpand"><a tabindex="-1" id="random68db9bb584ce37_label_2_12" href="https://training-formation.phac-aspc.gc.ca/course/index.php">Courses</a></p><ul id="random68db9bb584ce315_group" role="group"><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce317_group" aria-labelledby="random68db9bb584ce316_label_3_13"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_13">Laboratory Biosafety and Biosecurity</span></p><ul id="random68db9bb584ce317_group" role="group" aria-hidden="true"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce319_group" aria-labelledby="random68db9bb584ce318_label_4_14"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce318_label_4_14">E-Learning Courses</span></p><ul id="random68db9bb584ce319_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_109" data-node-key="109" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_15"><p class="tree_item branch" id="expandable_branch_10_109"><span tabindex="-1" id="random68db9bb584ce320_label_5_15">Biological Agents</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_111" data-node-key="111" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_16"><p class="tree_item branch" id="expandable_branch_10_111"><span tabindex="-1" id="random68db9bb584ce320_label_5_16">Biosafety</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_112" data-node-key="112" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_17"><p class="tree_item branch" id="expandable_branch_10_112"><span tabindex="-1" id="random68db9bb584ce320_label_5_17">Biosecurity</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_113" data-node-key="113" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_18"><p class="tree_item branch" id="expandable_branch_10_113"><span tabindex="-1" id="random68db9bb584ce320_label_5_18">Risk Assessments</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_114" data-node-key="114" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_19"><p class="tree_item branch" id="expandable_branch_10_114"><span tabindex="-1" id="random68db9bb584ce320_label_5_19">Containment / Containment Levels</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_110" data-node-key="110" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_20"><p class="tree_item branch" id="expandable_branch_10_110"><span tabindex="-1" id="random68db9bb584ce320_label_5_20">Decontamination / Waste Management</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_115" data-node-key="115" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_21"><p class="tree_item branch" id="expandable_branch_10_115"><span tabindex="-1" id="random68db9bb584ce320_label_5_21">Acts and Regulations / Inspections</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_116" data-node-key="116" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_22"><p class="tree_item branch" id="expandable_branch_10_116"><span tabindex="-1" id="random68db9bb584ce320_label_5_22">Working with Animals</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_117" data-node-key="117" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_23"><p class="tree_item branch" id="expandable_branch_10_117"><span tabindex="-1" id="random68db9bb584ce320_label_5_23">Resources for Teaching Laboratories</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_130" data-node-key="130" data-node-type="10" aria-labelledby="random68db9bb584ce320_label_5_24"><p class="tree_item branch" id="expandable_branch_10_130"><span tabindex="-1" id="random68db9bb584ce320_label_5_24">Incident Management</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce321_group" aria-labelledby="random68db9bb584ce318_label_4_25"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce318_label_4_25">Bulletins</span></p><ul id="random68db9bb584ce321_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_171" data-node-key="171" data-node-type="10" aria-labelledby="random68db9bb584ce322_label_5_26"><p class="tree_item branch" id="expandable_branch_10_171"><span tabindex="-1" id="random68db9bb584ce322_label_5_26">2020</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_172" data-node-key="172" data-node-type="10" aria-labelledby="random68db9bb584ce322_label_5_27"><p class="tree_item branch" id="expandable_branch_10_172"><span tabindex="-1" id="random68db9bb584ce322_label_5_27">2021</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_173" data-node-key="173" data-node-type="10" aria-labelledby="random68db9bb584ce322_label_5_28"><p class="tree_item branch" id="expandable_branch_10_173"><span tabindex="-1" id="random68db9bb584ce322_label_5_28">2022</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_183" data-node-key="183" data-node-type="10" aria-labelledby="random68db9bb584ce322_label_5_29"><p class="tree_item branch" id="expandable_branch_10_183"><span tabindex="-1" id="random68db9bb584ce322_label_5_29">2023</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_192" data-node-key="192" data-node-type="10" aria-labelledby="random68db9bb584ce322_label_5_30"><p class="tree_item branch" id="expandable_branch_10_192"><span tabindex="-1" id="random68db9bb584ce322_label_5_30">2024</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_193" data-node-key="193" data-node-type="10" aria-labelledby="random68db9bb584ce322_label_5_31"><p class="tree_item branch" id="expandable_branch_10_193"><span tabindex="-1" id="random68db9bb584ce322_label_5_31">2025</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_96" data-node-key="96" data-node-type="10" aria-labelledby="random68db9bb584ce318_label_4_32"><p class="tree_item branch" id="expandable_branch_10_96"><span tabindex="-1" id="random68db9bb584ce318_label_4_32">Centre for Biosecurity Webinar Series</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_150" data-node-key="150" data-node-type="10" aria-labelledby="random68db9bb584ce318_label_4_33"><p class="tree_item branch" id="expandable_branch_10_150"><span tabindex="-1" id="random68db9bb584ce318_label_4_33">Podcasts</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce323_group" aria-labelledby="random68db9bb584ce318_label_4_34"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce318_label_4_34">Printable Resources</span></p><ul id="random68db9bb584ce323_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_139" data-node-key="139" data-node-type="10" aria-labelledby="random68db9bb584ce324_label_5_35"><p class="tree_item branch" id="expandable_branch_10_139"><span tabindex="-1" id="random68db9bb584ce324_label_5_35">Information Sheets</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_140" data-node-key="140" data-node-type="10" aria-labelledby="random68db9bb584ce324_label_5_36"><p class="tree_item branch" id="expandable_branch_10_140"><span tabindex="-1" id="random68db9bb584ce324_label_5_36">Posters</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_168" data-node-key="168" data-node-type="10" aria-labelledby="random68db9bb584ce318_label_4_37"><p class="tree_item branch" id="expandable_branch_10_168"><span tabindex="-1" id="random68db9bb584ce318_label_4_37">Guidance</span></p></li></ul></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce325_group" aria-labelledby="random68db9bb584ce316_label_3_39"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_39">Public Health Agency of Canada Officer Training</span></p><ul id="random68db9bb584ce325_group" role="group" aria-hidden="true"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce327_group" aria-labelledby="random68db9bb584ce326_label_4_40"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce326_label_4_40">Screening and Quarantine Officer Training</span></p><ul id="random68db9bb584ce327_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_104" data-node-key="104" data-node-type="10" aria-labelledby="random68db9bb584ce328_label_5_41"><p class="tree_item branch" id="expandable_branch_10_104"><span tabindex="-1" id="random68db9bb584ce328_label_5_41">Pre-designation Training for all Officers Under th...</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_107" data-node-key="107" data-node-type="10" aria-labelledby="random68db9bb584ce328_label_5_42"><p class="tree_item branch" id="expandable_branch_10_107"><span tabindex="-1" id="random68db9bb584ce328_label_5_42">Screening Officer Post Designation Training</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_105" data-node-key="105" data-node-type="10" aria-labelledby="random68db9bb584ce328_label_5_43"><p class="tree_item branch" id="expandable_branch_10_105"><span tabindex="-1" id="random68db9bb584ce328_label_5_43">Contraventions Regime</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_108" data-node-key="108" data-node-type="10" aria-labelledby="random68db9bb584ce328_label_5_44"><p class="tree_item branch" id="expandable_branch_10_108"><span tabindex="-1" id="random68db9bb584ce328_label_5_44">Quarantine Officer Specific Training</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_106" data-node-key="106" data-node-type="10" aria-labelledby="random68db9bb584ce328_label_5_45"><p class="tree_item branch" id="expandable_branch_10_106"><span tabindex="-1" id="random68db9bb584ce328_label_5_45">On the Job Learning Tools</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce329_group" aria-labelledby="random68db9bb584ce326_label_4_46"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce326_label_4_46">Environmental Health Officers</span></p><ul id="random68db9bb584ce329_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_146" data-node-key="146" data-node-type="10" aria-labelledby="random68db9bb584ce330_label_5_47"><p class="tree_item branch" id="expandable_branch_10_146"><span tabindex="-1" id="random68db9bb584ce330_label_5_47">Ongoing Training</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_164" data-node-key="164" data-node-type="10" aria-labelledby="random68db9bb584ce326_label_4_48"><p class="tree_item branch" id="expandable_branch_10_164"><span tabindex="-1" id="random68db9bb584ce326_label_4_48">Occupational Health and Safety</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_93" data-node-key="93" data-node-type="10" aria-labelledby="random68db9bb584ce326_label_4_49"><p class="tree_item branch" id="expandable_branch_10_93"><span tabindex="-1" id="random68db9bb584ce326_label_4_49">Fit Testing Training</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce331_group" aria-labelledby="random68db9bb584ce326_label_4_51"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce326_label_4_51">Inspector Training</span></p><ul id="random68db9bb584ce331_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_143" data-node-key="143" data-node-type="10" aria-labelledby="random68db9bb584ce332_label_5_52"><p class="tree_item branch" id="expandable_branch_10_143"><span tabindex="-1" id="random68db9bb584ce332_label_5_52">Designation Training</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_91" data-node-key="91" data-node-type="10" aria-labelledby="random68db9bb584ce332_label_5_53"><p class="tree_item branch" id="expandable_branch_10_91"><span tabindex="-1" id="random68db9bb584ce332_label_5_53">Inspector Training</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_184" data-node-key="184" data-node-type="10" aria-labelledby="random68db9bb584ce332_label_5_54"><p class="tree_item branch" id="expandable_branch_10_184"><span tabindex="-1" id="random68db9bb584ce332_label_5_54">Designations - Laboratory Biosafety and Biosecurity</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_48" data-node-key="48" data-node-type="10" aria-labelledby="random68db9bb584ce326_label_4_55"><p class="tree_item branch" id="expandable_branch_10_48"><span tabindex="-1" id="random68db9bb584ce326_label_4_55">Designated Analyst Training</span></p></li></ul></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce333_group" aria-labelledby="random68db9bb584ce316_label_3_56"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_56">Health Emergency Management</span></p><ul id="random68db9bb584ce333_group" role="group" aria-hidden="true"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce335_group" aria-labelledby="random68db9bb584ce334_label_4_57"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce334_label_4_57">Training and Development Unit (CEP)</span></p><ul id="random68db9bb584ce335_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_163" data-node-key="163" data-node-type="10" aria-labelledby="random68db9bb584ce336_label_5_60"><p class="tree_item branch" id="expandable_branch_10_163"><span tabindex="-1" id="random68db9bb584ce336_label_5_60">Contact Tracing Training</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_47" data-node-key="47" data-node-type="10" aria-labelledby="random68db9bb584ce334_label_4_62"><p class="tree_item branch" id="expandable_branch_10_47"><span tabindex="-1" id="random68db9bb584ce334_label_4_62"> International Health Regulations </span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_5" data-node-key="5" data-node-type="10" aria-labelledby="random68db9bb584ce334_label_4_64"><p class="tree_item branch" id="expandable_branch_10_5"><span tabindex="-1" id="random68db9bb584ce334_label_4_64">Emergency Preparedness and Response</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_152" data-node-key="152" data-node-type="10" aria-labelledby="random68db9bb584ce334_label_4_65"><p class="tree_item branch" id="expandable_branch_10_152"><span tabindex="-1" id="random68db9bb584ce334_label_4_65">National Emergency Strategic Stockpile (NESS)</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_51" data-node-key="51" data-node-type="10" aria-labelledby="random68db9bb584ce334_label_4_66"><p class="tree_item branch" id="expandable_branch_10_51"><span tabindex="-1" id="random68db9bb584ce334_label_4_66">Exercise Sandbox</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_92" data-node-key="92" data-node-type="10" aria-labelledby="random68db9bb584ce334_label_4_68"><p class="tree_item branch" id="expandable_branch_10_92"><span tabindex="-1" id="random68db9bb584ce334_label_4_68">COVID-19 Outbreak Investigation Toolkit</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_121" data-node-key="121" data-node-type="10" aria-labelledby="random68db9bb584ce334_label_4_69"><p class="tree_item branch" id="expandable_branch_10_121"><span tabindex="-1" id="random68db9bb584ce334_label_4_69">Centre for Biosecurity</span></p></li></ul></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_95" data-node-key="95" data-node-type="10" aria-labelledby="random68db9bb584ce316_label_3_73"><p class="tree_item branch" id="expandable_branch_10_95"><span tabindex="-1" id="random68db9bb584ce316_label_3_73">Core Compliance and Enforcement Curriculum - Found...</span></p></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce337_group" aria-labelledby="random68db9bb584ce316_label_3_74"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_74">Public Health and Disease Prevention</span></p><ul id="random68db9bb584ce337_group" role="group" aria-hidden="true"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_176" data-node-key="176" data-node-type="10" aria-labelledby="random68db9bb584ce338_label_4_75"><p class="tree_item branch" id="expandable_branch_10_176"><span tabindex="-1" id="random68db9bb584ce338_label_4_75">Communicable Diseases Knowledge Hub  </span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_101" data-node-key="101" data-node-type="10" aria-labelledby="random68db9bb584ce338_label_4_76"><p class="tree_item branch" id="expandable_branch_10_101"><span tabindex="-1" id="random68db9bb584ce338_label_4_76">National Microbiology Lab (UNDER DEVELOPMENT)</span></p></li></ul></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce339_group" aria-labelledby="random68db9bb584ce316_label_3_81"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_81">Curriculum Resources for K - 12 Students and Teachers</span></p><ul id="random68db9bb584ce339_group" role="group" aria-hidden="true"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_157" data-node-key="157" data-node-type="10" aria-labelledby="random68db9bb584ce340_label_4_82"><p class="tree_item branch" id="expandable_branch_10_157"><span tabindex="-1" id="random68db9bb584ce340_label_4_82">Kindergarten to Grade 1</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_153" data-node-key="153" data-node-type="10" aria-labelledby="random68db9bb584ce340_label_4_83"><p class="tree_item branch" id="expandable_branch_10_153"><span tabindex="-1" id="random68db9bb584ce340_label_4_83">Grades 2 - 3</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_154" data-node-key="154" data-node-type="10" aria-labelledby="random68db9bb584ce340_label_4_84"><p class="tree_item branch" id="expandable_branch_10_154"><span tabindex="-1" id="random68db9bb584ce340_label_4_84">Grades 4 - 6</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_155" data-node-key="155" data-node-type="10" aria-labelledby="random68db9bb584ce340_label_4_85"><p class="tree_item branch" id="expandable_branch_10_155"><span tabindex="-1" id="random68db9bb584ce340_label_4_85">Grades 7 - 9</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_156" data-node-key="156" data-node-type="10" aria-labelledby="random68db9bb584ce340_label_4_86"><p class="tree_item branch" id="expandable_branch_10_156"><span tabindex="-1" id="random68db9bb584ce340_label_4_86">Grades 10 - 12</span></p></li></ul></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_166" data-node-key="166" data-node-type="10" aria-labelledby="random68db9bb584ce316_label_3_87"><p class="tree_item branch" id="expandable_branch_10_166"><span tabindex="-1" id="random68db9bb584ce316_label_3_87">Parents &amp; Students</span></p></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce341_group" aria-labelledby="random68db9bb584ce316_label_3_88"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_88">Canadian Food Inspection Agency (CFIA)</span></p><ul id="random68db9bb584ce341_group" role="group" aria-hidden="true"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_55" data-node-key="55" data-node-type="10" aria-labelledby="random68db9bb584ce342_label_4_89"><p class="tree_item branch" id="expandable_branch_10_55"><span tabindex="-1" id="random68db9bb584ce342_label_4_89">Industry</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_11" data-node-key="11" data-node-type="10" aria-labelledby="random68db9bb584ce342_label_4_90"><p class="tree_item branch" id="expandable_branch_10_11"><span tabindex="-1" id="random68db9bb584ce342_label_4_90">Food Safety</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce343_group" aria-labelledby="random68db9bb584ce342_label_4_91"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce342_label_4_91">Animal Health</span></p><ul id="random68db9bb584ce343_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_119" data-node-key="119" data-node-type="10" aria-labelledby="random68db9bb584ce344_label_5_92"><p class="tree_item branch" id="expandable_branch_10_119"><span tabindex="-1" id="random68db9bb584ce344_label_5_92">Specified Risk Material (SRM) Control Measures in ...</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_120" data-node-key="120" data-node-type="10" aria-labelledby="random68db9bb584ce344_label_5_93"><p class="tree_item branch" id="expandable_branch_10_120"><span tabindex="-1" id="random68db9bb584ce344_label_5_93">Mesures de contrôle du matériel à risque spécifié ...</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce345_group" aria-labelledby="random68db9bb584ce342_label_4_94"><p class="tree_item branch"><span tabindex="-1" id="random68db9bb584ce342_label_4_94">Plant Health</span></p><ul id="random68db9bb584ce345_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce347_group" aria-labelledby="random68db9bb584ce346_label_5_95"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce346_label_5_95">Seed Analyst Accreditation</span></p><ul id="random68db9bb584ce347_group" role="group" aria-hidden="true"><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_127" data-node-key="127" data-node-type="10" aria-labelledby="random68db9bb584ce348_label_6_96"><p class="tree_item branch" id="expandable_branch_10_127"><span tabindex="-1" id="random68db9bb584ce348_label_6_96">2022 exams</span></p></li><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_138" data-node-key="138" data-node-type="10" aria-labelledby="random68db9bb584ce348_label_6_97"><p class="tree_item branch" id="expandable_branch_10_138"><span tabindex="-1" id="random68db9bb584ce348_label_6_97">2023 exams</span></p></li><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_148" data-node-key="148" data-node-type="10" aria-labelledby="random68db9bb584ce348_label_6_98"><p class="tree_item branch" id="expandable_branch_10_148"><span tabindex="-1" id="random68db9bb584ce348_label_6_98">Review Session</span></p></li><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_149" data-node-key="149" data-node-type="10" aria-labelledby="random68db9bb584ce348_label_6_99"><p class="tree_item branch" id="expandable_branch_10_149"><span tabindex="-1" id="random68db9bb584ce348_label_6_99">2024 Exams</span></p></li><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_187" data-node-key="187" data-node-type="10" aria-labelledby="random68db9bb584ce348_label_6_100"><p class="tree_item branch" id="expandable_branch_10_187"><span tabindex="-1" id="random68db9bb584ce348_label_6_100">2025 Exams</span></p></li></ul></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce349_group" aria-labelledby="random68db9bb584ce342_label_4_101"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce342_label_4_101">Partner Sharing</span></p><ul id="random68db9bb584ce349_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_131" data-node-key="131" data-node-type="10" aria-labelledby="random68db9bb584ce350_label_5_102"><p class="tree_item branch" id="expandable_branch_10_131"><span tabindex="-1" id="random68db9bb584ce350_label_5_102">Government of Japan</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce351_group" aria-labelledby="random68db9bb584ce350_label_5_103"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce350_label_5_103">IAB external partners sharing</span></p><ul id="random68db9bb584ce351_group" role="group" aria-hidden="true"><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_194" data-node-key="194" data-node-type="10" aria-labelledby="random68db9bb584ce352_label_6_104"><p class="tree_item branch" id="expandable_branch_10_194"><span tabindex="-1" id="random68db9bb584ce352_label_6_104">Food Safety</span></p></li><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_196" data-node-key="196" data-node-type="10" aria-labelledby="random68db9bb584ce352_label_6_105"><p class="tree_item branch" id="expandable_branch_10_196"><span tabindex="-1" id="random68db9bb584ce352_label_6_105">Plant Health</span></p></li><li class="type_category depth_6 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_197" data-node-key="197" data-node-type="10" aria-labelledby="random68db9bb584ce352_label_6_106"><p class="tree_item branch" id="expandable_branch_10_197"><span tabindex="-1" id="random68db9bb584ce352_label_6_106">Horizontal (Tri Business Line)</span></p></li></ul></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_199" data-node-key="199" data-node-type="10" aria-labelledby="random68db9bb584ce350_label_5_107"><p class="tree_item branch" id="expandable_branch_10_199"><span tabindex="-1" id="random68db9bb584ce350_label_5_107">Canadian Grain Commission / Commission canadienne ...</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce353_group" aria-labelledby="random68db9bb584ce342_label_4_108"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce342_label_4_108">Horizontal (Tri Business Line) </span></p><ul id="random68db9bb584ce353_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_87" data-node-key="87" data-node-type="10" aria-labelledby="random68db9bb584ce354_label_5_109"><p class="tree_item branch" id="expandable_branch_10_87"><span tabindex="-1" id="random68db9bb584ce354_label_5_109">Fundamentals for the Development of Lead Auditors</span></p></li></ul></li></ul></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce355_group" aria-labelledby="random68db9bb584ce316_label_3_111"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_111">Statistics Canada</span></p><ul id="random68db9bb584ce355_group" role="group" aria-hidden="true"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_180" data-node-key="180" data-node-type="10" aria-labelledby="random68db9bb584ce356_label_4_112"><p class="tree_item branch" id="expandable_branch_10_180"><span tabindex="-1" id="random68db9bb584ce356_label_4_112">The Zone Training</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce357_group" aria-labelledby="random68db9bb584ce356_label_4_114"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce356_label_4_114">Data Literacy Training Initiative Portal</span></p><ul id="random68db9bb584ce357_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_202" data-node-key="202" data-node-type="10" aria-labelledby="random68db9bb584ce358_label_5_115"><p class="tree_item branch" id="expandable_branch_10_202"><span tabindex="-1" id="random68db9bb584ce358_label_5_115">Building Data Confidence</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce359_group" aria-labelledby="random68db9bb584ce356_label_4_117"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce356_label_4_117">Corporate Learning</span></p><ul id="random68db9bb584ce359_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_190" data-node-key="190" data-node-type="10" aria-labelledby="random68db9bb584ce360_label_5_118"><p class="tree_item branch" id="expandable_branch_10_190"><span tabindex="-1" id="random68db9bb584ce360_label_5_118">Leadership Pathways</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" aria-owns="random68db9bb584ce361_group" aria-labelledby="random68db9bb584ce356_label_4_120"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce356_label_4_120">Open-Source Software</span></p><ul id="random68db9bb584ce361_group" role="group" aria-hidden="true"><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_201" data-node-key="201" data-node-type="10" aria-labelledby="random68db9bb584ce362_label_5_121"><p class="tree_item branch" id="expandable_branch_10_201"><span tabindex="-1" id="random68db9bb584ce362_label_5_121">R Training</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_204" data-node-key="204" data-node-type="10" aria-labelledby="random68db9bb584ce362_label_5_122"><p class="tree_item branch" id="expandable_branch_10_204"><span tabindex="-1" id="random68db9bb584ce362_label_5_122">Python Training</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_205" data-node-key="205" data-node-type="10" aria-labelledby="random68db9bb584ce362_label_5_123"><p class="tree_item branch" id="expandable_branch_10_205"><span tabindex="-1" id="random68db9bb584ce362_label_5_123">Git/GitLab Training</span></p></li><li class="type_category depth_5 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_206" data-node-key="206" data-node-type="10" aria-labelledby="random68db9bb584ce362_label_5_124"><p class="tree_item branch" id="expandable_branch_10_206"><span tabindex="-1" id="random68db9bb584ce362_label_5_124">Parquet Training</span></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_200" data-node-key="200" data-node-type="10" aria-labelledby="random68db9bb584ce356_label_4_125"><p class="tree_item branch" id="expandable_branch_10_200"><span tabindex="-1" id="random68db9bb584ce356_label_4_125">EC RDP</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_203" data-node-key="203" data-node-type="10" aria-labelledby="random68db9bb584ce356_label_4_126"><p class="tree_item branch" id="expandable_branch_10_203"><span tabindex="-1" id="random68db9bb584ce356_label_4_126">ORPS</span></p></li></ul></li><li class="type_category depth_3 contains_branch" role="treeitem" aria-expanded="true" aria-owns="random68db9bb584ce363_group" aria-labelledby="random68db9bb584ce316_label_3_127"><p class="tree_item branch canexpand"><span tabindex="-1" id="random68db9bb584ce316_label_3_127">Health Canada</span></p><ul id="random68db9bb584ce363_group" role="group"><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_161" data-node-key="161" data-node-type="10" aria-labelledby="random68db9bb584ce364_label_4_128"><p class="tree_item branch" id="expandable_branch_10_161"><span tabindex="-1" id="random68db9bb584ce364_label_4_128">Food and Nutrition</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_125" data-node-key="125" data-node-type="10" aria-labelledby="random68db9bb584ce364_label_4_129"><p class="tree_item branch" id="expandable_branch_10_125"><span tabindex="-1" id="random68db9bb584ce364_label_4_129">Healthy Environments and Consumer Safety</span></p></li><li class="type_category depth_4 contains_branch current_branch" role="treeitem" aria-expanded="true" aria-owns="random68db9bb584ce365_group" aria-labelledby="random68db9bb584ce364_label_4_130"><p class="tree_item branch active_tree_node"><span tabindex="-1" id="random68db9bb584ce364_label_4_130">Medical Devices</span></p><ul id="random68db9bb584ce365_group" role="group"><li class="type_course depth_5 item_with_icon" role="treeitem" aria-labelledby="random68db9bb584ce366_label_5_131"><p class="tree_item hasicon"><a tabindex="-1" id="random68db9bb584ce366_label_5_131" title="Medical Device Establishment Licensing and Post-market Regulation" href="https://training-formation.phac-aspc.gc.ca/course/view.php?id=532"><i class="icon fa fa-graduation-cap fa-fw navicon" aria-hidden="true"  ></i><span class="item-content-wrap">Medical Device Establishment Licensing and Post-ma...</span></a></p></li><li class="type_course depth_5 item_with_icon" role="treeitem" aria-labelledby="random68db9bb584ce366_label_5_132"><p class="tree_item hasicon"><a tabindex="-1" id="random68db9bb584ce366_label_5_132" title=" Understanding How Medical Devices are Regulated in Canada " href="https://training-formation.phac-aspc.gc.ca/course/view.php?id=186"><i class="icon fa fa-graduation-cap fa-fw navicon" aria-hidden="true"  ></i><span class="item-content-wrap"> Understanding How Medical Devices are Regulated i...</span></a></p></li></ul></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_79" data-node-key="79" data-node-type="10" aria-labelledby="random68db9bb584ce364_label_4_133"><p class="tree_item branch" id="expandable_branch_10_79"><span tabindex="-1" id="random68db9bb584ce364_label_4_133">Office of Laboratory Safety</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_14" data-node-key="14" data-node-type="10" aria-labelledby="random68db9bb584ce364_label_4_134"><p class="tree_item branch" id="expandable_branch_10_14"><span tabindex="-1" id="random68db9bb584ce364_label_4_134">Stakeholder and Citizen Engagement</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_170" data-node-key="170" data-node-type="10" aria-labelledby="random68db9bb584ce364_label_4_135"><p class="tree_item branch" id="expandable_branch_10_170"><span tabindex="-1" id="random68db9bb584ce364_label_4_135">Public Service Occupational Health Program (PSOHP)</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_20" data-node-key="20" data-node-type="10" aria-labelledby="random68db9bb584ce364_label_4_136"><p class="tree_item branch" id="expandable_branch_10_20"><span tabindex="-1" id="random68db9bb584ce364_label_4_136">Employee Assistance Services - Health Canada (EAS-HC)</span></p></li><li class="type_category depth_4 contains_branch" role="treeitem" aria-expanded="false" data-requires-ajax="true" data-loaded="false" data-node-id="expandable_branch_10_124" data-node-key="124" data-node-type="10" aria-labelledby="random68db9bb584ce364_label_4_137"><p class="tree_item branch" id="expandable_branch_10_124"><span tabindex="-1" id="random68db9bb584ce364_label_4_137">Privacy Management</span></p></li></ul></li></ul></li></ul></li></ul></div></section><span class="skip-block-to" id="sb-2"></span></aside>
+            </section>
+
+    </div>
+</div><header id="adaptable-page-header-wrapper">
+    <div id="header1" class="above-header">
+        <div class="container">
+            <nav class="navbar navbar-expand btco-hover-menu">
+                <button class="navbar-toggler nav-link aabtn d-block d-lg-none px-1 my-1 border-0" data-toggler="drawers" data-action="toggle" data-target="theme_adaptable-drawers-primary">
+                    <span aria-hidden="true" class="fa fa-bars"></span>
+                    <span class="sr-only">Side panel</span>
+                </button>
+
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ml-auto my-auto">
+                        <li class="my-auto m-1"></li>
+
+                        <li class="nav-item navbarsearchsocial mx-md-1 my-auto">
+                            <div id="searchinput-navbar-68db9bb597d0668db9bb584ce370" class="simplesearchform">
+    <div class="collapse" id="searchform-navbar">
+        <form autocomplete="off" action="https://training-formation.phac-aspc.gc.ca/course/search.php" method="get" accept-charset="utf-8" class="mform form-inline searchform-navbar">
+                <input type="hidden" name="context" value="39220">
+            <div class="input-group">
+                <label for="searchinput-68db9bb597d0668db9bb584ce370">
+                    <span class="sr-only">Course search</span>
+                </label>
+                    <input type="text"
+                       id="searchinput-68db9bb597d0668db9bb584ce370"
+                       class="form-control withclear"
+                       placeholder="Course search"
+                       aria-label="Course search"
+                       name="q"
+                       data-region="input"
+                       autocomplete="off"
+                    >
+                    <a class="btn btn-close"
+                        data-action="closesearch"
+                        data-toggle="collapse"
+                        href="#searchform-navbar"
+                        role="button"
+                    >
+                        <i class="icon fa fa-times fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">Close</span>
+                    </a>
+                <div class="input-group-append">
+                    <button type="submit" class="btn btn-submit" data-action="submit">
+                        <i class="icon fa fa-search fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">Course search</span>
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+    <a
+        class="btn btn-open rounded-0 nav-link"
+        data-toggle="collapse"
+        data-action="opensearch"
+        href="#searchform-navbar"
+        role="button"
+        aria-expanded="false"
+        aria-controls="searchform-navbar"
+        title="Toggle search input"
+    >
+        <i class="icon fa fa-search fa-fw " aria-hidden="true"  ></i>
+        <span class="sr-only">Toggle search input</span>
+    </a>
+</div>
+                        </li>
+
+
+                        <li class="nav-item dropdown ml-2 my-auto"><li class="nav-item dropdown my-auto"><a href="https://training-formation.phac-aspc.gc.ca/course/index.php?categoryid=42" class="nav-link dropdown-toggle my-auto" role="button" id="langmenu1" aria-haspopup="true" aria-expanded="false" aria-controls="dropdownlangmenu1" data-target="https://training-formation.phac-aspc.gc.ca/course/index.php?categoryid=42" data-toggle="dropdown" title="Language"><i class="icon fa fa-globe fa-lg"></i><span class="langdesc">English ‎(en)‎</span></a><ul role="menu" class="dropdown-menu" id="dropdownlangmenu1" aria-labelledby="langmenu1"><li><a title="English ‎(en)‎" class="dropdown-item" href="https://training-formation.phac-aspc.gc.ca/course/index.php?categoryid=42&amp;lang=en">English ‎(en)‎</a></li><li><a title="Français ‎(fr)‎" class="dropdown-item" href="https://training-formation.phac-aspc.gc.ca/course/index.php?categoryid=42&amp;lang=fr">Français ‎(fr)‎</a></li></ul></li></li>
+
+                        
+
+                        <li class="nav-item"><a class="btn-login d-inline-block" href="https://training-formation.phac-aspc.gc.ca/login/index.php">Log in</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <div id="page-header" class="container d-block">
+        <div class="row d-flex justify-content-start align-items-center h-100">
+            <div class="col-lg-8 p-0">
+                <div class="bd-highlight d-flex">
+                    <div class="pb-2 pr-3 pt-2 bd-highlight d-inline-block"><a href=https://training-formation.phac-aspc.gc.ca aria-label="Home" title="PHAC Training Portal"><img src=//training-formation.phac-aspc.gc.ca/pluginfile.php/1/theme_adaptable/logo/1757588480/PHAC-LOGO-EN-white.svg id="logo" alt="Public Health Agency of Canada"></a></div>
+                    <div id="headertitle" class="bd-highlight pt-2 d-inline-block"><h1><span id="sitetitle">PHAC Training Portal</span></h1></div>
+                </div>
+                <div id="course-header">
+                    
+                </div>
+            </div>
+            <div class="col-lg-4">
+            </div>
+
+        </div>
+    </div>
+
+
+</header>
+
+
+<div  class="drawer drawer-left drawer-primary d-print-none not-initialized" data-region="fixed-drawer" id="theme_adaptable-drawers-primary" data-preference="" data-state="show-drawer-primary" data-forceopen="0" data-close-on-resize="1">
+    <div class="drawerheader">
+        <button
+            class="btn drawertoggle icon-no-margin hidden"
+            data-toggler="drawers"
+            data-action="closedrawer"
+            data-target="theme_adaptable-drawers-primary"
+            data-toggle="tooltip"
+            data-placement="right"
+            title="Close drawer"
+        >
+            <i class="icon fa fa-times fa-fw " aria-hidden="true"  ></i>
+        </button>
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                <div class="list-group">
+                <a href="https://training-formation.phac-aspc.gc.ca/local/facilitator/" class="list-group-item list-group-item-action" >
+                    Manage Training
+                </a>
+                <a id="drop-down-2" href="#" class="list-group-item list-group-item-action icons-collapse-expand collapsed d-flex" data-toggle="collapse" data-target="#drop-down-menu-2" aria-expanded="false" aria-controls="drop-down-menu-2">
+                    Help
+                    <span class="ml-auto expanded-icon icon-no-margin mx-2">
+                        <i class="icon fa fa-caret-down fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">
+                            Collapse
+                        </span>
+                    </span>
+                    <span class="ml-auto collapsed-icon icon-no-margin mx-2">
+                        <i class="icon fa fa-caret-right fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">
+                            Expand
+                        </span>
+                    </span>
+                </a>
+                <div class="collapse list-group-item p-0 border-0" role="menu" id="drop-down-menu-2" aria-labelledby="drop-down-2">
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=3" class="list-group-item list-group-item-action" >
+                                Frequently asked questions
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=8" class="list-group-item list-group-item-action" >
+                                Web Browser Requirements
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=9" class="list-group-item list-group-item-action" >
+                                Audio
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=10" class="list-group-item list-group-item-action" >
+                                Screen Sizing
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=1" class="list-group-item list-group-item-action" >
+                                About Us
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=4" class="list-group-item list-group-item-action" >
+                                Terms and Conditions
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=5" class="list-group-item list-group-item-action" >
+                                Transparency
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=6" class="list-group-item list-group-item-action" >
+                                Contact Us
+                            </a>
+                </div>
+                <a href="https://training-formation.phac-aspc.gc.ca/local/facilitator/" class="list-group-item list-group-item-action" >
+                    Manage Training
+                </a>
+                <a id="drop-down-2" href="#" class="list-group-item list-group-item-action icons-collapse-expand collapsed d-flex" data-toggle="collapse" data-target="#drop-down-menu-2" aria-expanded="false" aria-controls="drop-down-menu-2">
+                    Help
+                    <span class="ml-auto expanded-icon icon-no-margin mx-2">
+                        <i class="icon fa fa-caret-down fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">
+                            Collapse
+                        </span>
+                    </span>
+                    <span class="ml-auto collapsed-icon icon-no-margin mx-2">
+                        <i class="icon fa fa-caret-right fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">
+                            Expand
+                        </span>
+                    </span>
+                </a>
+                <div class="collapse list-group-item p-0 border-0" role="menu" id="drop-down-menu-2" aria-labelledby="drop-down-2">
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=3" class="list-group-item list-group-item-action" >
+                                Frequently asked questions
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=8" class="list-group-item list-group-item-action" >
+                                Web Browser Requirements
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=9" class="list-group-item list-group-item-action" >
+                                Audio
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=10" class="list-group-item list-group-item-action" >
+                                Screen Sizing
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=1" class="list-group-item list-group-item-action" >
+                                About Us
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=4" class="list-group-item list-group-item-action" >
+                                Terms and Conditions
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=5" class="list-group-item list-group-item-action" >
+                                Transparency
+                            </a>
+                            <a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=6" class="list-group-item list-group-item-action" >
+                                Contact Us
+                            </a>
+                </div>
+        </div>
+
+    </div>
+</div><div id="page" class="drawers"><div class="drawer-toggles d-flex">
+    <div class="drawer-toggler drawer-right-toggle ml-auto d-print-none">
+        <button
+            class="btn icon-no-margin"
+            data-toggler="drawers"
+            data-action="toggle"
+            data-target="theme_adaptable-drawers-sidepost"
+            data-toggle="tooltip"
+            data-placement="right"
+            title="Open block drawer"
+        >
+            <span class="sr-only">Open block drawer</span>
+            <span class="dir-rtl-hide"><i class="icon fa fa-chevron-left fa-fw " aria-hidden="true"  ></i></span>
+            <span class="dir-ltr-hide"><i class="icon fa fa-chevron-right fa-fw " aria-hidden="true"  ></i></span>
+        </button>
+    </div>
+</div><div id="maincontainer" class="container outercont"><div class="row"><div id="page-second-header" class="col-12 pt-3 pb-3 d-none d-md-flex">
+    <div class="d-flex flex-fill flex-wrap align-items-center">
+        <div id="page-navbar" class="mr-auto">
+            <nav role="navigation" aria-label="Breadcrumb"><ol  class="breadcrumb d-none d-md-flex align-items-center"><i title="Home" class="fa fa-folder-open fa-lg"></i><span class="separator"><i class="fa-angle-right fa"></i></span><li><span itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="https://training-formation.phac-aspc.gc.ca/course/index.php"><span itemprop="title">Courses</span></a></span></li><span class="separator"><i class="fa-angle-right fa"></i></span><li><span itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="https://training-formation.phac-aspc.gc.ca/course/index.php?categoryid=144"><span itemprop="title">Health Canada</span></a></span></li><span class="separator"><i class="fa-angle-right fa"></i></span><li><span itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" aria-current="page" href="https://training-formation.phac-aspc.gc.ca/course/index.php?categoryid=42"><span itemprop="title">Medical Devices</span></a></span></li></ol></nav>
+        </div>
+    </div>
+</div></div><div id="page-content" class="row"><div id="region-main-box" class="col-12"><section id="region-main"><span class="notifications" id="user-notifications"></span><div role="main"><span id="maincontent"></span><span></span><div class="container-fluid tertiary-navigation" id="action_bar">
+    <div class="row">
+    
+            <div style="display:none" class="navitem">
+                <div class="urlselect text-truncate w-100">
+                    <form method="post" action="https://training-formation.phac-aspc.gc.ca/course/jumpto.php" class="form-inline" id="url_select_f68db9bb584ce31">
+                        <input type="hidden" name="sesskey" value="ONNduTUiFx">
+                            <label for="url_select68db9bb584ce32" class="sr-only">
+                                Course categories
+                            </label>
+                        <select  id="url_select68db9bb584ce32" class="custom-select urlselect text-truncate w-100" name="jump"
+                                 >
+                                    <option value="/course/index.php?categoryid=2" >Laboratory Biosafety and Biosecurity</option>
+                                    <option value="/course/index.php?categoryid=137" >Laboratory Biosafety and Biosecurity / E-Learning Courses</option>
+                                    <option value="/course/index.php?categoryid=109" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Biological Agents</option>
+                                    <option value="/course/index.php?categoryid=111" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Biosafety</option>
+                                    <option value="/course/index.php?categoryid=112" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Biosecurity</option>
+                                    <option value="/course/index.php?categoryid=113" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Risk Assessments</option>
+                                    <option value="/course/index.php?categoryid=114" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Containment / Containment Levels</option>
+                                    <option value="/course/index.php?categoryid=110" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Decontamination / Waste Management</option>
+                                    <option value="/course/index.php?categoryid=115" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Acts and Regulations / Inspections</option>
+                                    <option value="/course/index.php?categoryid=116" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Working with Animals</option>
+                                    <option value="/course/index.php?categoryid=117" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Resources for Teaching Laboratories</option>
+                                    <option value="/course/index.php?categoryid=130" >Laboratory Biosafety and Biosecurity / E-Learning Courses / Incident Management</option>
+                                    <option value="/course/index.php?categoryid=159" >Laboratory Biosafety and Biosecurity / Bulletins</option>
+                                    <option value="/course/index.php?categoryid=171" >Laboratory Biosafety and Biosecurity / Bulletins / 2020</option>
+                                    <option value="/course/index.php?categoryid=172" >Laboratory Biosafety and Biosecurity / Bulletins / 2021</option>
+                                    <option value="/course/index.php?categoryid=173" >Laboratory Biosafety and Biosecurity / Bulletins / 2022</option>
+                                    <option value="/course/index.php?categoryid=183" >Laboratory Biosafety and Biosecurity / Bulletins / 2023</option>
+                                    <option value="/course/index.php?categoryid=192" >Laboratory Biosafety and Biosecurity / Bulletins / 2024</option>
+                                    <option value="/course/index.php?categoryid=193" >Laboratory Biosafety and Biosecurity / Bulletins / 2025</option>
+                                    <option value="/course/index.php?categoryid=96" >Laboratory Biosafety and Biosecurity / Centre for Biosecurity Webinar Series</option>
+                                    <option value="/course/index.php?categoryid=150" >Laboratory Biosafety and Biosecurity / Podcasts</option>
+                                    <option value="/course/index.php?categoryid=129" >Laboratory Biosafety and Biosecurity / Printable Resources</option>
+                                    <option value="/course/index.php?categoryid=139" >Laboratory Biosafety and Biosecurity / Printable Resources / Information Sheets</option>
+                                    <option value="/course/index.php?categoryid=140" >Laboratory Biosafety and Biosecurity / Printable Resources / Posters</option>
+                                    <option value="/course/index.php?categoryid=168" >Laboratory Biosafety and Biosecurity / Guidance</option>
+                                    <option value="/course/index.php?categoryid=99" >Public Health Agency of Canada Officer Training</option>
+                                    <option value="/course/index.php?categoryid=80" >Public Health Agency of Canada Officer Training / Screening and Quarantine Officer Training</option>
+                                    <option value="/course/index.php?categoryid=104" >Public Health Agency of Canada Officer Training / Screening and Quarantine Officer Training / Pre-designation Training for all Officers Under the Quarantine Act</option>
+                                    <option value="/course/index.php?categoryid=107" >Public Health Agency of Canada Officer Training / Screening and Quarantine Officer Training / Screening Officer Post Designation Training</option>
+                                    <option value="/course/index.php?categoryid=105" >Public Health Agency of Canada Officer Training / Screening and Quarantine Officer Training / Contraventions Regime</option>
+                                    <option value="/course/index.php?categoryid=108" >Public Health Agency of Canada Officer Training / Screening and Quarantine Officer Training / Quarantine Officer Specific Training</option>
+                                    <option value="/course/index.php?categoryid=106" >Public Health Agency of Canada Officer Training / Screening and Quarantine Officer Training / On the Job Learning Tools</option>
+                                    <option value="/course/index.php?categoryid=145" >Public Health Agency of Canada Officer Training / Environmental Health Officers</option>
+                                    <option value="/course/index.php?categoryid=146" >Public Health Agency of Canada Officer Training / Environmental Health Officers / Ongoing Training</option>
+                                    <option value="/course/index.php?categoryid=164" >Public Health Agency of Canada Officer Training / Occupational Health and Safety</option>
+                                    <option value="/course/index.php?categoryid=93" >Public Health Agency of Canada Officer Training / Fit Testing Training</option>
+                                    <option value="/course/index.php?categoryid=181" >Public Health Agency of Canada Officer Training / Inspector Training</option>
+                                    <option value="/course/index.php?categoryid=143" >Public Health Agency of Canada Officer Training / Inspector Training / Designation Training</option>
+                                    <option value="/course/index.php?categoryid=91" >Public Health Agency of Canada Officer Training / Inspector Training / Inspector Training</option>
+                                    <option value="/course/index.php?categoryid=184" >Public Health Agency of Canada Officer Training / Inspector Training / Designations - Laboratory Biosafety and Biosecurity</option>
+                                    <option value="/course/index.php?categoryid=48" >Public Health Agency of Canada Officer Training / Designated Analyst Training</option>
+                                    <option value="/course/index.php?categoryid=4" >Health Emergency Management</option>
+                                    <option value="/course/index.php?categoryid=85" >Health Emergency Management / Training and Development Unit (CEP)</option>
+                                    <option value="/course/index.php?categoryid=162" >Health Emergency Management / Training and Development Unit (CEP) / Modules</option>
+                                    <option value="/course/index.php?categoryid=163" >Health Emergency Management / Training and Development Unit (CEP) / Contact Tracing Training</option>
+                                    <option value="/course/index.php?categoryid=47" >Health Emergency Management /  International Health Regulations </option>
+                                    <option value="/course/index.php?categoryid=5" >Health Emergency Management / Emergency Preparedness and Response</option>
+                                    <option value="/course/index.php?categoryid=152" >Health Emergency Management / National Emergency Strategic Stockpile (NESS)</option>
+                                    <option value="/course/index.php?categoryid=51" >Health Emergency Management / Exercise Sandbox</option>
+                                    <option value="/course/index.php?categoryid=92" >Health Emergency Management / COVID-19 Outbreak Investigation Toolkit</option>
+                                    <option value="/course/index.php?categoryid=121" >Health Emergency Management / Centre for Biosecurity</option>
+                                    <option value="/course/index.php?categoryid=95" >Core Compliance and Enforcement Curriculum - Foundations of Inspection and Enforcement</option>
+                                    <option value="/course/index.php?categoryid=8" >Public Health and Disease Prevention</option>
+                                    <option value="/course/index.php?categoryid=176" >Public Health and Disease Prevention / Communicable Diseases Knowledge Hub  </option>
+                                    <option value="/course/index.php?categoryid=101" >Public Health and Disease Prevention / National Microbiology Lab (UNDER DEVELOPMENT)</option>
+                                    <option value="/course/index.php?categoryid=126" >Curriculum Resources for K - 12 Students and Teachers</option>
+                                    <option value="/course/index.php?categoryid=157" >Curriculum Resources for K - 12 Students and Teachers / Kindergarten to Grade 1</option>
+                                    <option value="/course/index.php?categoryid=153" >Curriculum Resources for K - 12 Students and Teachers / Grades 2 - 3</option>
+                                    <option value="/course/index.php?categoryid=154" >Curriculum Resources for K - 12 Students and Teachers / Grades 4 - 6</option>
+                                    <option value="/course/index.php?categoryid=155" >Curriculum Resources for K - 12 Students and Teachers / Grades 7 - 9</option>
+                                    <option value="/course/index.php?categoryid=156" >Curriculum Resources for K - 12 Students and Teachers / Grades 10 - 12</option>
+                                    <option value="/course/index.php?categoryid=166" >Parents &amp; Students</option>
+                                    <option value="/course/index.php?categoryid=25" >Canadian Food Inspection Agency (CFIA)</option>
+                                    <option value="/course/index.php?categoryid=55" >Canadian Food Inspection Agency (CFIA) / Industry</option>
+                                    <option value="/course/index.php?categoryid=11" >Canadian Food Inspection Agency (CFIA) / Food Safety</option>
+                                    <option value="/course/index.php?categoryid=15" >Canadian Food Inspection Agency (CFIA) / Animal Health</option>
+                                    <option value="/course/index.php?categoryid=119" >Canadian Food Inspection Agency (CFIA) / Animal Health / Specified Risk Material (SRM) Control Measures in Canada</option>
+                                    <option value="/course/index.php?categoryid=120" >Canadian Food Inspection Agency (CFIA) / Animal Health / Mesures de contrôle du matériel à risque spécifié (MRS) au Canada</option>
+                                    <option value="/course/index.php?categoryid=12" >Canadian Food Inspection Agency (CFIA) / Plant Health</option>
+                                    <option value="/course/index.php?categoryid=103" >Canadian Food Inspection Agency (CFIA) / Plant Health / Seed Analyst Accreditation</option>
+                                    <option value="/course/index.php?categoryid=127" >Canadian Food Inspection Agency (CFIA) / Plant Health / Seed Analyst Accreditation / 2022 exams</option>
+                                    <option value="/course/index.php?categoryid=138" >Canadian Food Inspection Agency (CFIA) / Plant Health / Seed Analyst Accreditation / 2023 exams</option>
+                                    <option value="/course/index.php?categoryid=148" >Canadian Food Inspection Agency (CFIA) / Plant Health / Seed Analyst Accreditation / Review Session</option>
+                                    <option value="/course/index.php?categoryid=149" >Canadian Food Inspection Agency (CFIA) / Plant Health / Seed Analyst Accreditation / 2024 Exams</option>
+                                    <option value="/course/index.php?categoryid=187" >Canadian Food Inspection Agency (CFIA) / Plant Health / Seed Analyst Accreditation / 2025 Exams</option>
+                                    <option value="/course/index.php?categoryid=134" >Canadian Food Inspection Agency (CFIA) / Partner Sharing</option>
+                                    <option value="/course/index.php?categoryid=131" >Canadian Food Inspection Agency (CFIA) / Partner Sharing / Government of Japan</option>
+                                    <option value="/course/index.php?categoryid=186" >Canadian Food Inspection Agency (CFIA) / Partner Sharing / IAB external partners sharing</option>
+                                    <option value="/course/index.php?categoryid=194" >Canadian Food Inspection Agency (CFIA) / Partner Sharing / IAB external partners sharing / Food Safety</option>
+                                    <option value="/course/index.php?categoryid=196" >Canadian Food Inspection Agency (CFIA) / Partner Sharing / IAB external partners sharing / Plant Health</option>
+                                    <option value="/course/index.php?categoryid=197" >Canadian Food Inspection Agency (CFIA) / Partner Sharing / IAB external partners sharing / Horizontal (Tri Business Line)</option>
+                                    <option value="/course/index.php?categoryid=199" >Canadian Food Inspection Agency (CFIA) / Partner Sharing / Canadian Grain Commission / Commission canadienne des grains</option>
+                                    <option value="/course/index.php?categoryid=135" >Canadian Food Inspection Agency (CFIA) / Horizontal (Tri Business Line) </option>
+                                    <option value="/course/index.php?categoryid=87" >Canadian Food Inspection Agency (CFIA) / Horizontal (Tri Business Line)  / Fundamentals for the Development of Lead Auditors</option>
+                                    <option value="/course/index.php?categoryid=133" >Statistics Canada</option>
+                                    <option value="/course/index.php?categoryid=180" >Statistics Canada / The Zone Training</option>
+                                    <option value="/course/index.php?categoryid=142" >Statistics Canada / Data Literacy Training Initiative Portal</option>
+                                    <option value="/course/index.php?categoryid=202" >Statistics Canada / Data Literacy Training Initiative Portal / Building Data Confidence</option>
+                                    <option value="/course/index.php?categoryid=175" >Statistics Canada / Corporate Learning</option>
+                                    <option value="/course/index.php?categoryid=190" >Statistics Canada / Corporate Learning / Leadership Pathways</option>
+                                    <option value="/course/index.php?categoryid=191" >Statistics Canada / Open-Source Software</option>
+                                    <option value="/course/index.php?categoryid=201" >Statistics Canada / Open-Source Software / R Training</option>
+                                    <option value="/course/index.php?categoryid=204" >Statistics Canada / Open-Source Software / Python Training</option>
+                                    <option value="/course/index.php?categoryid=205" >Statistics Canada / Open-Source Software / Git/GitLab Training</option>
+                                    <option value="/course/index.php?categoryid=206" >Statistics Canada / Open-Source Software / Parquet Training</option>
+                                    <option value="/course/index.php?categoryid=200" >Statistics Canada / EC RDP</option>
+                                    <option value="/course/index.php?categoryid=203" >Statistics Canada / ORPS</option>
+                                    <option value="/course/index.php?categoryid=144" >Health Canada</option>
+                                    <option value="/course/index.php?categoryid=161" >Health Canada / Food and Nutrition</option>
+                                    <option value="/course/index.php?categoryid=125" >Health Canada / Healthy Environments and Consumer Safety</option>
+                                    <option value="/course/index.php?categoryid=42" selected>Health Canada / Medical Devices</option>
+                                    <option value="/course/index.php?categoryid=79" >Health Canada / Office of Laboratory Safety</option>
+                                    <option value="/course/index.php?categoryid=14" >Health Canada / Stakeholder and Citizen Engagement</option>
+                                    <option value="/course/index.php?categoryid=170" >Health Canada / Public Service Occupational Health Program (PSOHP)</option>
+                                    <option value="/course/index.php?categoryid=20" >Health Canada / Employee Assistance Services - Health Canada (EAS-HC)</option>
+                                    <option value="/course/index.php?categoryid=124" >Health Canada / Privacy Management</option>
+                        </select>
+                            <noscript>
+                                <input type="submit" class="btn btn-secondary ml-1" value="Go">
+                            </noscript>
+                    </form>
+                </div>
+            </div>
+    
+            <div class="navitem">
+                <div class="simplesearchform ">
+                    <form autocomplete="off" action="https://training-formation.phac-aspc.gc.ca/course/search.php" method="get" accept-charset="utf-8" class="mform form-inline simplesearchform">
+                    <div class="input-group">
+                        <label for="searchinput-68db9bb5854a268db9bb584ce33">
+                            <span class="sr-only">Search courses</span>
+                        </label>
+                        <input type="text"
+                           id="searchinput-68db9bb5854a268db9bb584ce33"
+                           class="form-control"
+                           placeholder="Search courses"
+                           aria-label="Search courses"
+                           name="search"
+                           data-region="input"
+                           autocomplete="off"
+                           value=""
+                        >
+                        <div class="input-group-append">
+                            <button type="submit"
+                                class="btn  btn-primary search-icon"
+                                
+                            >
+                                <i class="icon fa fa-search fa-fw " aria-hidden="true"  ></i>
+                                <span class="sr-only">Search courses</span>
+                            </button>
+                        </div>
+                
+                    </div>
+                    </form>
+                </div>            </div>
+    </div>
+</div><div class="course_category_tree clearfix "><div class="content"><div class="courses category-browse category-browse-42"><div class="coursebox clearfix" data-courseid="532" data-type="1"><div class="info"><h3 class="coursename"><a class="aalink" href="https://training-formation.phac-aspc.gc.ca/course/view.php?id=532">Medical Device Establishment Licensing and Post-market Regulation</a></h3><div class="moreinfo"></div></div><div class="content"><div class="d-flex"><div class="flex-grow-1"><div class="summary"><div class="no-overflow"><p>The intent of the e-learning course, Understanding How Medical Devices are Regulated in Canada – Medical Device Establishment Licensing and Post-market Regulation, is to help stakeholders understand Health Canada’s post-market regulatory requirements for medical devices, including topics such as Medical Device Establishment Licensing, Inspections and Compliance Verifications.</p><p></p></div></div></div></div></div></div><div class="coursebox clearfix" data-courseid="186" data-type="1"><div class="info"><h3 class="coursename"><a class="aalink" href="https://training-formation.phac-aspc.gc.ca/course/view.php?id=186"> Understanding How Medical Devices are Regulated in Canada </a></h3><div class="moreinfo"></div></div><div class="content"><div class="d-flex"><div class="flex-grow-1"><div class="summary"><div class="no-overflow">This Device Advice: e-Learning tool is intended to educate stakeholders on the
+premarket regulatory requirements for medical devices in Canada. Designed as an interactive learning platform, it covers a range of topics, including risk classification, licensing and labelling requirements, required submission documents, licence application types, licence amendments, and management of applications.
+
+This tool is recommended for various medical device stakeholders, including manufacturers, importers, distributors, consultants, healthcare groups and academia. 
+
+</div></div></div></div></div></div></div></div></div></div></section></div></div></div><footer id="page-footer" class="d-block">
+    <div id="course-footer"></div>
+    <div class="container blockplace1"><div class="row"><div class="left-col col-12"><div class="gov-links-footer" style="width:100%;">
+    <div class="gov-links-footer-1" style="width:100%;">
+        <div class="gov-links-footer-2" style="width:100%;">
+            <div lang="en" class="multilang" xml:lang="en">
+                <ul style="list-style-type:none;padding:0;text-align:left;">
+                    <li style="margin-bottom:10px;"><a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=1"><strong>About Us</strong></a></li>
+                    <li style="margin-bottom:10px;"><a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=6"><strong>Contact Us</strong></a></li>
+                    <li style="margin-bottom:10px;"><a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=4"><strong>Terms and Conditions</strong></a></li>
+                    <li style="margin-bottom:10px;"><a href="https://training-formation.phac-aspc.gc.ca/local/pages/?id=5"><strong>Transparency</strong></a></li>
+                </ul>
+            </div>
+            <div class="gov-links-footer-last" style="margin-left:auto;">
+                <a target="_blank" href="https://www.canada.ca" rel="noreferrer noopener">
+                    <img src="https://training-formation.phac-aspc.gc.ca/pluginfile.php/1/theme_adaptable/adaptablemarkettingimages/0/canada-wordmark-white.svg" alt="Symbol of the Government of Canada" width="300" height="71" class="img-fluid atto_image_button_text-bottom" style="margin-right:0;" />
+                </a>
+            </div>
+        </div>
+
+        
+</div></div></div></div></div>
+    <div class="info container2 clearfix">
+        <div class="container">
+            <div class="row">
+                <div class="tool_usertours-resettourcontainer"></div>
+                <div class="col-md-4 my-md-0 my-2 helplink"></div>
+                <div class="col-md-4 my-md-0 my-2"></div>
+            </div>
+            <div class="row">
+                <div class="col-12 my-md-0 my-2">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<div id="back-to-top"><i class="fa fa-angle-up "></i></div>
+
+
+</div>
+</div>
+
+
+<script>
+   var loginContainer = document.querySelector("div .login-container");
+   if (loginContainer != null) {
+  //remove 'skip to create new account' link
+  var createNewAccountLink = loginContainer.querySelector(
+    "div.loginform>a.sr-only"
+  );
+
+  if (createNewAccountLink != null) {
+    createNewAccountLink.remove();
+  }
+
+  //change skip link to go to 'username'
+  var skipLink = document.querySelector("[href='#maincontent'");
+  if (skipLink != null) {
+    if (document.querySelector(".login-form") == null) {
+      //this is the create new account page
+      skipLink.setAttribute("href", "#id_username");
+      //move expand all button
+      var expand = loginContainer.querySelector(".collapsible-actions");
+      var firstfield = loginContainer.querySelector("fieldset");
+
+      if (firstfield != null && expand != null) {
+        firstfield.parentNode.insertBefore(expand, firstfield);
+        var expanda = expand.querySelector("a");
+        if (expanda != null) {
+          expanda.setAttribute("href", "#" + firstfield.id);
+        }
+      }
+      //associate password instructions with password field
+      var passwordInstructions = loginContainer.querySelector(
+        "[data-name='passwordpolicyinfo']"
+      );
+      if (passwordInstructions != null) {
+        passwordInstructions.setAttribute("id", "pwdinstructions");
+        var passwordInput = loginContainer.querySelector("#id_password");
+        if (passwordInput != null) {
+          passwordInput.setAttribute("aria-describedby", "pwdinstructions");
+        }
+      }
+    } else {
+      skipLink.setAttribute("href", "#username");
+    }
+  }
+
+  var requiredElems = loginContainer.querySelectorAll("div .text-danger");
+
+  requiredElems.forEach((currElem) => {
+    if (currElem.tagName === "DIV") {
+      /*currElem.setAttribute("tabindex", "0" );    */
+
+      var grandparent =
+        currElem.parentElement.parentElement.querySelector("label");
+
+      if (grandparent != null) {
+        var requiredLabel =
+          grandparent.innerText +
+          " " +
+          currElem.querySelector("i").getAttribute("aria-label");
+        grandparent.setAttribute("aria-label", requiredLabel);
+      }
+    }
+  });
+}
+</script>
+
+<script>
+    function runAfterLoad() {
+        var thepage = document.querySelector("#page");
+        thepage.style.removeProperty('overflow');
+    }
+    window.addEventListener("load", function () {
+        window.setTimeout(runAfterLoad, 1000);
+    }, false);
+     
+</script>
+
+<!--
+<script>
+     var breadcrumbSeparators = document.querySelectorAll("#page-navbar>nav[role='navigation']>ol.breadcrumb span.separator");
+
+breadcrumbSeparators.forEach( breadcrumb => {
+
+        breadcrumb.remove();
+        } );
+
+    var homeicon = document.querySelector("#page-navbar>nav[role='navigation']>ol.breadcrumb>i[title='Home']");
+
+    if ( homeicon != null ) {
+       //homeicon.remove();
+        var parent = homeicon.parentNode;
+        var wrapper = document.createElement('li');
+        //wrapper.style = "padding-right:10px";
+
+        parent.replaceChild(wrapper, homeicon);
+        wrapper.appendChild(homeicon);
+    }
+
+    var navigationli = document.querySelectorAll("#page-navbar>nav[role='navigation']>ol.breadcrumb li");
+
+    navigationli.forEach((lineitem, index) => {
+        //if ( index > 0 ) {
+            lineitem.classList.add("breadcrumb-item");
+        //}
+});
+</script>
+-->
+
+<script>
+    var langdrop = document.querySelector("ul[id*='dropdownlangmenu']");
+
+    if ( langdrop != null ) {
+     
+        var langitems = langdrop.querySelectorAll("li");
+
+        langitems.forEach( langitem => {
+
+           langitem.setAttribute("role", "none");
+           var langa =  langitem.querySelector("a");
+
+           if ( langa != null ) {
+               langa.setAttribute("role","menuitem");
+               const langarray = langa.getAttribute("href").split("&lang=");
+               langa.setAttribute("lang", langarray[1]);
+           }
+        });
+    }
+
+</script>
+
+<script>
+    var searchResults = document.querySelector("div .course-search-result");
+
+    if ( searchResults != null ) {
+
+         var enrollmentKeys = searchResults.querySelectorAll(".fa-key.icon");
+
+       enrollmentKeys.forEach( (currElem)=> {
+
+             var newLabel = currElem.getAttribute("aria-label");
+             if (document.documentElement.lang === "en" ) {
+                newLabel = newLabel + " with key";
+            } else {
+                newLabel = newLabel + " avec clé";
+            }
+            
+            currElem.setAttribute("aria-label", newLabel);
+            currElem.setAttribute("title", newLabel);
+        } );
+        
+        var showall = searchResults.querySelectorAll(".paging-showall");
+        showall.forEach( (currElem)=> {
+            var achild = currElem.querySelector("a");
+            if ( achild ) {
+                if (document.documentElement.lang === "en") {
+                    achild.innerHTML = achild.innerHTML + " results";
+                }
+                else {
+                    achild.innerHTML = achild.innerHTML + " résultats";
+                }
+            }
+        });
+        
+        //associate enrollment icons with course name link
+        var idnum = 0;
+        var courseInfos = searchResults.querySelectorAll("div.info");
+        courseInfos.forEach( (currElem)=> {
+            var courselink = currElem.querySelector("h3.coursename a.aalink");
+            var enroliconsparent = currElem.querySelector("div.enrolmenticons");
+            if ( courselink && enroliconsparent ) {
+                var enrolicons = enroliconsparent.children;
+
+                if ( enrolicons ) {
+                    //var describedbyval = courselink.innerHTML;
+                    var describedbyval = "";
+                    for ( var i = 0; i < enrolicons.length; i++ ) {
+                       /* enrolicons[i].setAttribute("id", "enrlid"+idnum);
+                        describedbyval = describedbyval + " enrlid" + idnum;
+                        idnum++; */
+                        
+                       
+                        describedbyval = describedbyval + " " +(enrolicons[i].tagName === "I" ? enrolicons[i].getAttribute("aria-label") : ( enrolicons[i].tagName === "IMG"  ? enrolicons[i].getAttribute("alt") : "" ));
+
+                         enrolicons[i].setAttribute("role","presentation");
+                         enrolicons[i].removeAttribute("aria-label");
+                         enrolicons[i].removeAttribute("alt");
+                    }
+                    courselink.setAttribute("aria-description",describedbyval);
+                    //courselink.setAttribute("aria-describedby",describedbyval);
+                }
+            }
+
+        });
+    }
+</script>
+
+
+
+<script>
+    var navBar = document.querySelector("#main-navbar");
+
+    if ( navBar ){
+        var elemsWithTitle = navBar.querySelectorAll("[title]");
+        elemsWithTitle.forEach( (currElem)=> {
+            currElem.removeAttribute("title"); 
+        }); 
+    }
+</script>
+
+<script>
+    var eventsblock = document.querySelector(".calendar_filters");
+    if ( eventsblock ) {
+        var eventfilters = eventsblock.querySelectorAll("[data-action='filter-event-type']");
+        eventfilters.forEach( (currElem)=> {
+            currElem.setAttribute("role", "button" );
+        });
+    }
+</script><script>
+//<![CDATA[
+var require = {
+    baseUrl : 'https://training-formation.phac-aspc.gc.ca/lib/requirejs.php/1757588480/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://training-formation.phac-aspc.gc.ca/lib/javascript.php/1757588480/lib/jquery/jquery-3.6.1.min',
+        jqueryui: 'https://training-formation.phac-aspc.gc.ca/lib/javascript.php/1757588480/lib/jquery/ui-1.13.2/jquery-ui.min',
+        jqueryprivate: 'https://training-formation.phac-aspc.gc.ca/lib/javascript.php/1757588480/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+      // Stub module for 'process'. This is a workaround for a bug in MathJax (see MDL-60458).
+      '*': { process: 'core/first' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script src="https://training-formation.phac-aspc.gc.ca/lib/javascript.php/1757588480/lib/requirejs/require.min.js"></script>
+<script>
+//<![CDATA[
+M.util.js_pending("core/first");
+require(['core/first'], function() {
+require(['core/prefetch'])
+;
+
+        require(['jquery', 'core/custom_interaction_events'], function($, CustomEvents) {
+            CustomEvents.define('#url_select68db9bb584ce32', [CustomEvents.events.accessibleChange]);
+            $('#url_select68db9bb584ce32').on(CustomEvents.events.accessibleChange, function() {
+                if ($(this).val()) {
+                    $('#url_select_f68db9bb584ce31').submit();
+                }
+            });
+        });
+    ;
+M.util.js_pending('theme_adaptable/adaptable'); require(['theme_adaptable/adaptable'], function(amd) {amd.init({"stickynavbar":true}); M.util.js_complete('theme_adaptable/adaptable');});;
+
+require([
+    'jquery',
+    'core_calendar/selectors',
+    'core_calendar/events',
+], function(
+    $,
+    CalendarSelectors,
+    CalendarEvents
+) {
+    var root = $('#month-upcoming-mini-68db9bb58bfc168db9bb584ce34');
+
+    $('body').on(CalendarEvents.filterChanged, function(e, data) {
+        M.util.js_pending("month-upcoming-mini-68db9bb58bfc168db9bb584ce34-filterChanged");
+
+        // A filter value has been changed.
+        // Find all matching cells in the popover data, and hide them.
+        var target = $("#month-upcoming-mini-68db9bb58bfc168db9bb584ce34").find(CalendarSelectors.eventType[data.type]);
+
+        var transitionPromise = $.Deferred();
+        if (data.hidden) {
+            transitionPromise.then(function() {
+                return target.slideUp('fast').promise();
+            });
+        } else {
+            transitionPromise.then(function() {
+                return target.slideDown('fast').promise();
+            });
+        }
+
+        transitionPromise.then(function() {
+            M.util.js_complete("month-upcoming-mini-68db9bb58bfc168db9bb584ce34-filterChanged");
+
+            return;
+        });
+
+        transitionPromise.resolve();
+    });
+});
+;
+M.util.js_pending('block_navigation/navblock'); require(['block_navigation/navblock'], function(amd) {amd.init("4"); M.util.js_complete('block_navigation/navblock');});;
+M.util.js_pending('block_settings/settingsblock'); require(['block_settings/settingsblock'], function(amd) {amd.init("5", null); M.util.js_complete('block_settings/settingsblock');});;
+
+require(['theme_boost/drawers']);
+;
+
+require(
+[
+    'jquery',
+],
+function(
+    $
+) {
+    var uniqid = "68db9bb597d0668db9bb584ce370";
+    var container = $('#searchinput-navbar-' + uniqid);
+    var opensearch = container.find('[data-action="opensearch"]');
+    var input = container.find('[data-region="input"]');
+    var submit = container.find('[data-action="submit"]');
+
+    submit.on('click', function(e) {
+        if (input.val() === '') {
+            e.preventDefault();
+        }
+    });
+    container.on('hidden.bs.collapse', function() {
+        opensearch.removeClass('d-none');
+        input.val('');
+    });
+    container.on('show.bs.collapse', function() {
+        opensearch.addClass('d-none');
+    });
+    container.on('shown.bs.collapse', function() {
+        input.focus();
+    });
+});
+;
+
+require(['theme_boost/drawers']);
+;
+
+    M.util.js_pending('theme_boost/loader');
+    require(['theme_boost/loader', 'theme_boost/drawer'], function(Loader, Drawer) {
+        Drawer.init();
+        M.util.js_complete('theme_boost/loader');
+    });
+;
+M.util.js_pending('core/notification'); require(['core/notification'], function(amd) {amd.init(39220, []); M.util.js_complete('core/notification');});;
+M.util.js_pending('core/log'); require(['core/log'], function(amd) {amd.setConfig({"level":"warn"}); M.util.js_complete('core/log');});;
+M.util.js_pending('core/page_global'); require(['core/page_global'], function(amd) {amd.init(); M.util.js_complete('core/page_global');});;
+M.util.js_pending('core/utility'); require(['core/utility'], function(amd) {M.util.js_complete('core/utility');});
+    M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script>
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"Last modified","name":"Name","error":"Error","info":"Information","yes":"Yes","no":"No","viewallcourses":"View all courses","cancel":"Cancel","confirm":"Confirm","areyousure":"Are you sure?","closebuttontitle":"Close","unknownerror":"Unknown error","file":"File","url":"URL","collapseall":"Collapse all","expandall":"Expand all"},"repository":{"type":"Type","size":"Size","invalidjson":"Invalid JSON string","nofilesattached":"No files attached","filepicker":"File picker","logout":"Logout","nofilesavailable":"No files available","norepositoriesavailable":"Sorry, none of your current repositories can return files in the required format.","fileexistsdialogheader":"File exists","fileexistsdialog_editor":"A file with that name has already been attached to the text you are editing.","fileexistsdialog_filemanager":"A file with that name has already been attached","renameto":"Rename to \"{$a}\"","referencesexist":"There are {$a} links to this file","select":"Select"},"admin":{"confirmdeletecomments":"You are about to delete comments, are you sure?","confirmation":"Confirmation"},"debug":{"debuginfo":"Debug info","line":"Line","stacktrace":"Stack trace"},"langconfig":{"labelsep":": "}};
+//]]>
+</script>
+<script>
+//<![CDATA[
+(function() {Y.use("moodle-filter_mathjaxloader-loader",function() {M.filter_mathjaxloader.configure({"mathjaxconfig":"\nMathJax.Hub.Config({\n    config: [\"Accessible.js\", \"Safe.js\"],\n    errorSettings: { message: [\"!\"] },\n    skipStartupTypeset: true,\n    messageStyle: \"none\"\n});\n","lang":"en"});
+});
+M.util.help_popups.setup(Y);
+ M.util.js_pending('random68db9bb584ce371'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random68db9bb584ce371'); });
+})();
+//]]>
+</script>
+
+
+
+
+
+</body>
+</html>
